@@ -21,3 +21,10 @@ I decided to redesign the map to more fit the theme of a Death Match and to foll
 ![2020-10-16](https://github.com/sim2kid/Quake-Map/blob/master/map%20topdown/2020-10-16.jpg?raw=true)
 
 ***
+
+**17/10/2020**
+
+I've now made a rudimentary version of the level in TrenchBroom. You can see the files of that commit (here)[https://github.com/sim2kid/Quake-Map/releases/tag/dev0.1]. I left out the details for the level so I won't have to redo them all after testing. The next step is to get some playtesters and see what needs improvement. A tour of the level is embedded below.
+![Tour](https://youtu.be/jTWgdddNJ7c)
+
+***
