@@ -15,3 +15,9 @@ Here is the map I made. Each side has rotational symmetry and is separated by a 
 
 ***
 
+**16/10/2020**
+
+I decided to redesign the map to more fit the theme of a Death Match and to follow Romero's advice of avoiding symmetry and decorating the ceilings. For the most part, I kept the center room that divides the map in two. I offset the bridges to favor either one side or the other. The rooms surrounding it are set up to have tons of obstacles and height differences for two opponents to fight in. There are more ways down to the lower level than there are to the upper level which forces the gameplay into small hallways where it's hard to avoid getting shot. At the same time, a lot of drop-down points can be used as an advantaged place to shoot down oncoming enemies.
+![2020-10-16](https://github.com/sim2kid/Quake-Map/blob/master/map%20topdown/2020-10-16.jpg?raw=true)
+
+***
