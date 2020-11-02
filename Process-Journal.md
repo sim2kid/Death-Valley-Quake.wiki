@@ -26,6 +26,18 @@ I decided to redesign the map to more fit the theme of a Death Match and to foll
 
 I've now made a rudimentary version of the level in TrenchBroom. You can see the files of that commit [here](https://github.com/sim2kid/Quake-Map/releases/tag/dev0.1). I left out the details for the level so I won't have to redo them all after testing. The next step is to get some playtesters and see what needs improvement. A tour of the level is embedded below.
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=jTWgdddNJ7c)](https://youtu.be/jTWgdddNJ7c)
+[![YouTube thumbnail](https://img.youtube.com/vi/jTWgdddNJ7c/hqdefault.jpg)](https://youtu.be/jTWgdddNJ7c)
+
+***
+
+**24/10/2020**
+
+After a round of player testing, I made some changes to the map. Starting off, the first complaint was the ease of killing with the Rocket Launcher, so that's the first thing I changed. I replaced the Rocket launcher with a Granade launcher. The largest problem was camping, so by switching out the mega weapon, I was hoping to reduce that. There was also a lot of complaints on pick up locations and amounts, so I reduced some of the ammo amounts and moved around other pickups. I also had a bug where the super shotgun fell from its perch in the drop-off area, so I changed that to a room where you have to jump into to get the weapon. We'll come back after another round of testing and make changes!
+
+***
+
+**27/10/2020**
+
+After another round of testing, we have more responses on how to change the map! Let's start off with the results. Changing the rocket launcher seems to have raised the average enjoyment by 3/10 points. But the grenade launcher is just as powerful as the rocket launcher due to the map's small area. To combat this, So to combat this, I switched the grenade launcher and super shot gun's locations and reduced the number of rocket pick-ups (and since you pick up the launcher with 5 ammo, I may remove the rockets all together). I also textured and lit the entire map following the rules of Romero. I got comments saying that the playtesters like the geometry of the map as well. If the mega weapon problem is solved, the map should be a lot more balanced than it was before making the game much more fun!
 
 ***
