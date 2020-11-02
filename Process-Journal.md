@@ -40,4 +40,7 @@ After a round of player testing, I made some changes to the map. Starting off, t
 
 After another round of testing, we have more responses on how to change the map! Let's start off with the results. Changing the rocket launcher seems to have raised the average enjoyment by 3/10 points. But the grenade launcher is just as powerful as the rocket launcher due to the map's small area. To combat this, So to combat this, I switched the grenade launcher and super shot gun's locations and reduced the number of rocket pick-ups (and since you pick up the launcher with 5 ammo, I may remove the rockets all together). I also textured and lit the entire map following the rules of Romero. I got comments saying that the playtesters like the geometry of the map as well. If the mega weapon problem is solved, the map should be a lot more balanced than it was before making the game much more fun!
 
+You can see the tour and explanation video on youtube here:
+[![YouTube thumbnail](https://img.youtube.com/vi/WM8Ikb_x31E/hqdefault.jpg)](https://youtu.be/WM8Ikb_x31E)
+
 ***
